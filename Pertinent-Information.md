@@ -12,4 +12,7 @@
 
               _Table.1: Information Collected by various sources_
 |Sl.no| Components or Parts  | Mechanism /Working principle identified| Links|
-|-----|Electrical| Mechanical|----------------------------------------|------|
+|-----|----------------------|----------------------------------------|------|
+
+|     |Electrical| Mechanical|                                        |      |
+|-----|----------------------|----------------------------------------|------|
