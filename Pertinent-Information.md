@@ -11,8 +11,6 @@
      10.      https://youtu.be/z5EZ5yYsba8
 
               _Table.1: Information Collected by various sources_
-|Sl.no| Components or Parts  | Mechanism /Working principle identified| Links|
-|-----|----------------------|----------------------------------------|------|
+|Sl.no| Components or Parts  |Mechanical| Electrical| Mechanism /Working principle identified| Links|
+|-----|----------------------|----------|-----------|----------------------------------------|------|
 
-|     |Electrical| Mechanical|                                        |      |
-|-----|----------|-----------|----------------------------------------|------|
