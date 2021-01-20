@@ -5,17 +5,17 @@ UK Multispeciality Hospital at Hubballi is know for its patient's service and ho
 
 # 1.1 Question and Answer
 
-|sl.no|Questions|Answer|O/F/C|
+|sl.no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|------|-----|
-|01|How much the design should cost?|4000|C|
-|02|What should be the maximum weight of machine?|2-3 kg|C|
-|03|What should be size of machine?|1.5ft*1.5ft*1.5ft|C|
-|04|How many hours it has to be work?|3 hours|C|
-|05|Should the machine be automatic or manual?|The machine should be semiautomatic|O|
-|06|Should the machine be user friendly?|Yes|O|
-|07|What other feature are required?| |F|
-|08|It should be fixed or portable?|Portable|O|
-|09|Should it be wireless or wired?|Wireless|O|
+|01|How much the design should cost?|4000|Constriant|
+|02|What should be the maximum weight of machine?|2-3 kg|Constraint|
+|03|What should be size of machine?|1.5ft*1.5ft*1.5ft|Constraint|
+|04|How many hours it has to be work?|3 hours|Constraint|
+|05|Should the machine be automatic or manual?|The machine should be semiautomatic|Objective|
+|06|Should the machine be user friendly?|Yes|Objective|
+|07|What other feature are required?| |Function|
+|08|It should be fixed or portable?|Portable|Objective|
+|09|Should it be wireless or wired?|Wireless|Objective|
 
 # 1.2 Basic Survey And Requirements
 
