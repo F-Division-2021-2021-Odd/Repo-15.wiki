@@ -5,7 +5,7 @@
 
 # 1.1 Question and Answer
 
-|sl.no|Questions|Answers|Objective/Function/Constraint|
+|Sl.no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|------|-----|
 |01|How much the design should cost?|4000|Constriant|
 |02|What should be the maximum weight of machine?|2-3 kg|Constraint|
