@@ -56,7 +56,7 @@ _Machine must not exceed the volume of 1.5 cubic feet, it should be of 2-3kg wei
 
 # 1.5 Establish Functions
 
-|sl.no|Functions|
+|Sl.no|Functions|
 |-----|---------|
 |1| Helping patients|
 
