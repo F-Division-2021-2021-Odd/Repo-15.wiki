@@ -65,7 +65,21 @@ Design a semi-automatic patient seva bot, which is able to do acurate and hygeni
 
 #  Problem definition version 1.2
  
-Design a semi-automatic Patient seva bot, which 
+Design a semi-automatic Patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly.
+Machine must not exceed the volume of 1.5 cubic feet, it should be of 2-3kg weight, budget to build should not exceed Rs.4000 and it should work for
+ 3 hours continuously.
+
+# 1.5 Establish Functions
+
+|sl.no|Functions|
+|-----|---------|
+|1| Helping patients|
+
+#  Problem definition version 1.3
+
+ Design a semi-automatic Patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly.
+Machine must not exceed the volume of 1.5 cubic feet, it should be of 2-3kg weight, budget to build should not exceed Rs.4000 and it should work for
+ 3 hours continuously.
 
 
 
