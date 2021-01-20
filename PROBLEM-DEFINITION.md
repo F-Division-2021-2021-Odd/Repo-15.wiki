@@ -1,7 +1,7 @@
 
 
 ##  NEED STATEMENT:  
-UK Multispeciality Hospital at Hubballi is know for its patient's service and hospility. The hospital management is falling short of staff to take care of their patients.UK Hospital is need of automatic patient seva bots.These robots need to help the hospital staff serve the needs of the patients such as serve food,dispense pills etc..
+_UK Multispeciality Hospital at Hubballi is know for its patient's service and hospility. The hospital management is falling short of staff to take care of their patients.UK Hospital is need of automatic patient seva bots.These robots need to help the hospital staff serve the needs of the patients such as serve food,dispense pills etc.._
 
 # 1.1 Question and Answer
 
@@ -37,7 +37,7 @@ UK Multispeciality Hospital at Hubballi is know for its patient's service and ho
 
 # Problem definition version 1.1 
 
-Design a semi-automatic patient seva bot, which is able to do accurate and hygenic patient helping process, it should be portable and user friendly.
+_Design a semi-automatic patient seva bot, which is able to do accurate and hygenic patient helping process, it should be portable and user friendly._
 
 # 1.4 Identify Constraints
 
@@ -50,9 +50,9 @@ Design a semi-automatic patient seva bot, which is able to do accurate and hygen
 
 #  Problem definition version 1.2
  
-Design a semi-automatic Patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly.
-Machine must not exceed the volume of 1.5 cubic feet, it should be of 2-3kg weight, budget to build should not exceed Rs.4000 and it should work for
- 3 hours continuously.
+_Design a semi-automatic Patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly._
+_Machine must not exceed the volume of 1.5 cubic feet, it should be of 2-3kg weight, budget to build should not exceed Rs.4000 and it should work for_
+ _3 hours continuously._
 
 # 1.5 Establish Functions
 
@@ -62,6 +62,6 @@ Machine must not exceed the volume of 1.5 cubic feet, it should be of 2-3kg weig
 
 #  Problem definition version 1.3
 
- Design a semi-automatic Patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly.
-Machine must not exceed the volume of 1.5 cubic feet, it should be of 2-3kg weight, budget to build should not exceed Rs.4000 and it should work for
- 3 hours continuously.
+ _Design a semi-automatic Patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly._
+_Machine must not exceed the volume of 1.5 cubic feet, it should be of 2-3kg weight, budget to build should not exceed Rs.4000 and it should work for_
+ _3 hours continuously._
