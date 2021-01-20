@@ -7,28 +7,28 @@ UK Multispeciality Hospital at Hubballi is know for its patient's service and ho
 
 |sl.no|Questions|Answer|O/F/C|
 |-----|---------|------|-----|
-|01|How much design can cost?|4000|C|
-|02|what should be the maximum weight of machine?|2-3 kg|C|
-|03|what should be size of machine?|1.5ft*1.5ft*1.5ft|C|
-|04|how many hours it has to be work?|3 hours|C|
-|05|should the machine be automatic or manual?|the machine should be semiautomatic|O|
-|06|should the machine be user friendly?|yes|O|
-|07|what other feature are required?| |F|
-|08|it should be fixed or portable?|portable|O|
-|09|should it be wireless or wired?|wireless|O|
+|01|How much the design should cost?|4000|C|
+|02|What should be the maximum weight of machine?|2-3 kg|C|
+|03|What should be size of machine?|1.5ft*1.5ft*1.5ft|C|
+|04|How many hours it has to be work?|3 hours|C|
+|05|Should the machine be automatic or manual?|The machine should be semiautomatic|O|
+|06|Should the machine be user friendly?|Yes|O|
+|07|What other feature are required?| |F|
+|08|It should be fixed or portable?|Portable|O|
+|09|Should it be wireless or wired?|Wireless|O|
 
 # 1.2 Basic Survey And Requirements
 
-|sl.no|Observations from surveys|Requierments|
+|Sl.no|Observations from surveys|Requierments|
 |-----|-------------------------|------------|
 |01|Weight of machine|2-3kg|
-|02|system timing|3 hours continously|
-|03|cost|4000/-|
-|04|materials to be used|materials used to build,must be non toxic and light weight|
+|02|Working time of the system ?|3 hours continously|
+|03|Cost|4000/-|
+|04|Materials to be used|materials used to build,must be non toxic and light weight|
 
 # 1.3 Identify Client Objectives
 
-|sl.no|Objectives|
+|Sl.no|Objectives|
 |-----|----------|
 |1|Machine should be semi automatic|
 |2|Machine should be portable|
@@ -37,11 +37,11 @@ UK Multispeciality Hospital at Hubballi is know for its patient's service and ho
 
 # Problem definition version 1.1 
 
-Design a semi-automatic patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly.
+Design a semi-automatic patient seva bot, which is able to do accurate and hygenic patient helping process, it should be portable and user friendly.
 
 # 1.4 Identify Constraints
 
-|sl.no|constraints|
+|Sl.no|Constraints|
 |-----|-----------|
 |1| Machine should be of 2-3kg weight|
 |2| Dimensions 1.5 cubic ft|
