@@ -41,6 +41,19 @@ UK Multispeciality Hospital at Hubballi is know for its patient's service and ho
 |03|cost|4000/-|
 |04|materials to be used|materials used to build,must be non toxic and light weight|
 
+# 1.3 Identify Client Objectives
+
+|sl.no|Objectives|
+|-----|----------|
+|1|Machine should be semi automatic|
+|2|Machine should be portable|
+|3|Machine should be hygenic|
+|4|Machine should be user friendly|
+
+# Problem definition version 1.1 
+
+Design a semi-automatic patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly.
+
 
 
 
