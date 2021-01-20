@@ -13,4 +13,6 @@
               _Table.1: Information Collected by various sources_
 |Sl.no| Components or Parts  |Mechanical| Electrical| Mechanism /Working principle identified| Links|
 |-----|----------------------|----------|-----------|----------------------------------------|------|
+|1.|Arduino| |Yes| It is able to read inputs like light on a sensors, a finger on a button, or a Twitter message and turn it into an output|https://www.arduino.cc/en/guide/introduction|
+ 
 
