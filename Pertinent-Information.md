@@ -14,7 +14,4 @@
 |Sl.no| Components or Parts  |Mechanical| Electrical| Mechanism /Working principle identified| Links|
 |-----|----------------------|----------|-----------|----------------------------------------|------|
 |1.|Arduino| |Yes| It is able to read inputs like light on a sensors, a finger on a button, or a Twitter message and turn it into an output|https://www.arduino.cc/en/guide/introduction|
-|2.|Sensors||Yes| It is a device that responds to some type of the input from the environment such as heat, light, motion, temperature, pressure and moisture|https://www.elprocus.com/tilt-sensor-types-working-principle-and-its-applications/#:~:
-text=A%20sensor%20is%20a%20device,%2C%20temperature%2C%20pressure%20and%20moisture.&text=Vcc%20is%20used%20to%20power,of%20the%20sensor%20is%20analog.|
- 
-
+|2.|Sensors||Yes| It is a device that responds to some type of the input from the environment such as heat, light, motion, temperature, pressure and moisture | www.eiprocus.com |
