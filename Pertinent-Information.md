@@ -15,4 +15,5 @@
 |-----|----------------------|----------|-----------|----------------------------------------|------|
 |1.|Arduino| |Yes| It is able to read inputs like light on a sensors, a finger on a button, or a Twitter message and turn it into an output|https://www.arduino.cc/en/guide/introduction|
 |2.|Sensors||Yes| It is a device that responds to some type of the input from the environment such as heat, light, motion, temperature, pressure and moisture | www.eiprocus.com |
-|3.| Jumper Wires||Yes| It interconnects one electronic component to the other|
+|3.| Jumper Wires||Yes| It interconnects one electronic component to the other|https://en.wikipedia.org/wiki/Jump_wire|
+|4.| Actuators| Yes||It is responsible for the moving and controlling a 'mechanism or a system'|https://en.wikipedia.org/wiki/Actuator#:~:text=An%20actuator%20is%20a%20component,and%20a%20source%20of%20energy.|
