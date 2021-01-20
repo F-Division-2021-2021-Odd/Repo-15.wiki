@@ -54,6 +54,20 @@ UK Multispeciality Hospital at Hubballi is know for its patient's service and ho
 
 Design a semi-automatic patient seva bot, which is able to do acurate and hygenic patient helping process, it should be portable and user friendly.
 
+# 1.4 Identify Constraints
+
+|sl.no|constraints|
+|-----|-----------|
+|1| Machine should be of 2-3kg weight|
+|2| Dimensions 1.5 cubic ft|
+|3| Machine should work continuously for 3 hours|
+|4| Cost of machine should be within 4000/-|
+
+#  Problem definition version 1.2
+ 
+Design a semi-automatic Patient seva bot, which 
+
+
 
 
 
