@@ -17,3 +17,56 @@ UK Multispeciality Hospital at Hubballi is know for its patient's service and ho
 |02|Sanjeevini|01fe20bar031|
 |03|Akashata|01fe20bbt040|
 |04|Vinayak|01fe20bar025|
+
+# 1.1 Question and Answer
+
+|sl.no|Questions|Answer|O/F/C|
+|-----|---------|------|-----|
+|01|How much design can cost?|4000|C|
+|02|what should be the maximum weight of machine?|2-3 kg|C|
+|03|what should be size of machine?|1.5ft*1.5ft*1.5ft|C|
+|04|how many hours it has to be work?|3 hours|C|
+|05|should the machine be automatic or manual?|the machine should be semiautomatic|O|
+|06|should the machine be user friendly?|yes|O|
+|07|what other feature are required?| |F|
+|08|it should be fixed or portable?|portable|O|
+|09|should it be wireless or wired?|wireless|O|
+
+# 1.2 Basic Survey And Requirements
+
+|sl.no|Observations from surveys|Requierments|
+|-----|-------------------------|------------|
+|01|Weight of machine|2-3kg|
+|02|system timing|3 hours continously|
+|03|cost|4000/-|
+|04|materials to be used|materials used to build,must be non toxic and light weight|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
