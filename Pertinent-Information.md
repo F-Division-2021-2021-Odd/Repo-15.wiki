@@ -18,3 +18,4 @@
 |3.| Jumper Wires||Yes| It interconnects one electronic component to the other|https://en.wikipedia.org/wiki/Jump_wire|
 |4.| Actuators| Yes||It is responsible for the moving and controlling a 'mechanism or a system'|https://en.wikipedia.org/wiki/Actuator|
 |5.|Motors|Yes||It converts mechanical energy into electrical energy|https://en.wikipedia.org/wiki/Electric_motor|
+|6.|Manipulators|Yes||It deals with the position of links which are connected with the help of joints, which gives the position and every link present in the robot to place the end-effector to the required target|https://en.wikipedia.org/wiki/Manipulator_(device)|
