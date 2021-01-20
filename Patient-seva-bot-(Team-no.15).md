@@ -1,4 +1,4 @@
-#                                                        TEAM DETAILS
+#                                                        TEAM INFORMATION
 ## PROJECT:  Patient Seva Bot         
 
 
