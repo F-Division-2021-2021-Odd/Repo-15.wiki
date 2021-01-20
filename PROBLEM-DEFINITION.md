@@ -9,7 +9,7 @@
 |-----|---------|------|-----|
 |01|How much the design should cost?|4000|Constriant|
 |02|What should be the maximum weight of machine?|2-3 kg|Constraint|
-|03|What should be size of machine?|1.5ft*1.5ft*1.5ft|Constraint|
+|03|What should be size of machine?|1.5ft x 1.5ft x 1.5ft|Constraint|
 |04|How many hours it has to be work?|3 hours|Constraint|
 |05|Should the machine be automatic or manual?|The machine should be semiautomatic|Objective|
 |06|Should the machine be user friendly?|Yes|Objective|
