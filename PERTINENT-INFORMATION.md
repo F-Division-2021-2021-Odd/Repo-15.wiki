@@ -1,4 +1,19 @@
-### Links, from where the information has been collected :
+##  Adoption of robots in INDIAN Hospitals:-
+ Due to shortage of personal protective equipment,adoption of robots to treat covid -19 patients .Doctors are exploring how robots can be used to remotely test patients for the CORONA virus to prevent healthcare of workers.The medical industry is especially embracing seva robots ,which allow humans and robots to work safely together something that is especially crucial in a time when human-human contact must be limited.The INDIAN robot uses face and speech recognition to ask questions and thermal scanners to take temperature  reading.Once it has screened and cleared a person,it issues a pass to enter.In case it detects higher body temperature,it will alert the doctors ,and patient can consult a hospital doctor directly through the screen on the robot.
+
+![IN MUMBAI COVID-19 HOSPITAL](https://i.ytimg.com/vi/RpbYZ2eIjug/hqdefault.jpg)
+
+## ROLE OF ROBOTS HELPING TO FIGHT AGAINST COVID-19:-
+1.Robots are being used to disinfect hospitals and kill corona virus .
+
+2.The robots makes software for automated sanitize cleaner on thre surface.
+
+3.The robots can be used in variety of ways like navigating public spaces to avoid people and managing the data while seamlessy interating with customer.
+
+4.Autonomus floor care robots do 8,000 hours of daily work that would otherwise have to be done by human employees and put them at risk.
+
+![IN FORIEGN COUNTRIES](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE2KTEwq3GIm803dOSJw8cosiXUepcsTYPQQ&usqp=CAU)
+
       1.      https://youtu.be/fXSlSvukNqU
       2.      https://youtu.be/KcRm1SD87ak
       3.      https://youtu.be/UgYELw0hhc8
