@@ -1,4 +1,4 @@
-# List of Functions
+# Establishing Functions
 
 |sl.no| Functions|
 |-----|----------|
@@ -20,5 +20,31 @@
 |16|indication of machine on/off|
 |17|button inputs for mask|
 |18|button inputs for tissue paper|
+
+# Function Tree
+
+# Functional Clustering
+
+# Sub Systems Identified
+
+1. Temperature Measuring Unit
+2. Sanitizer Dispensing Unit
+3. Masks and Tissue Paper Dispensing Unit
+4. Interface Unit
+
+# Establishing Means- Morphological Chart
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 
